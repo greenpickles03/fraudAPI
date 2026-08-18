@@ -1,6 +1,7 @@
 spring:
   application:
     name: auth-service
+
   datasource:
     url: jdbc:postgresql://ep-late-sea-aa5s1qni-pooler.westus3.azure.neon.tech:5432/spingapi
     username: spingapi_owner
